@@ -1,0 +1,8 @@
+{
+  "name": "eliot-carlsen-site",
+  "private": true,
+  "type": "module",
+  "description": "Personal site for eliotcarlsen.xyz.",
+  "engines": { "node": ">=23.6" },
+  "scripts": { "build": "node src/build.ts", "dev": "node src/dev.ts" }
+}
