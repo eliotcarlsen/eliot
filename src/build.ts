@@ -66,7 +66,7 @@ function renderPage(): string {
 
 <main>
   <section class="hero">
-    <p class="eyebrow mono">${escapeHtml(site.role)} · ${escapeHtml(site.location)}</p>
+    <p class="eyebrow mono">${escapeHtml([site.role, site.location].filter(Boolean).join(" · "))}</p>
     <h1><span class="line">${escapeHtml(firstName)}</span><span class="line italic">${escapeHtml(rest.join(" "))}</span></h1>
     <p class="tagline">${escapeHtml(site.tagline)}</p>
     <a href="#work" class="scroll-cue mono">Scroll <span aria-hidden="true">↓</span></a>
