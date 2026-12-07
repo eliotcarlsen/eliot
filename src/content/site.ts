@@ -32,25 +32,46 @@ export const focusAreas = ["Data pipelines", "Spark", "Airflow", "AWS", "Snowfla
 
 export const projects: Project[] = [
   {
-    title: "Streaming ad measurement pipelines",
+    title: "YouTube measurement via Google Ads Data Hub",
     year: "2026",
     summary:
-      "Ingesting and validating streaming-platform impression data through a bronze, silver and gold data lake on AWS, with end-to-end audits that trace each day from raw file to production warehouse.",
-    tags: ["Spark", "Airflow", "AWS", "Snowflake"],
+      "Daily ETL that pulls YouTube impression and reach data out of Google Ads Data Hub, lands it in S3 and runs it through the data lake. Included large backfills, coverage audits across GCS and S3, and fixes for under-counted impressions.",
+    tags: ["Python", "BigQuery", "AWS", "Spark"],
+  },
+  {
+    title: "Netflix streaming impressions pipeline",
+    year: "2026",
+    summary:
+      "Server-to-server Netflix impression data flowing from S3 through bronze, silver and gold layers into the production warehouse, with a weekly audit that tells late data apart from silent partial loads.",
+    tags: ["Spark", "Airflow", "Snowflake"],
+  },
+  {
+    title: "Universal API framework upgrade",
+    year: "2026",
+    summary:
+      "Took iSpot's client-facing PHP API from Symfony 5.4 to 7.4 LTS across two releases, along with Doctrine ORM 3 and PHPUnit 10, reconciling hundreds of commits of drift and getting the full CI suite green.",
+    tags: ["PHP", "Symfony", "Doctrine"],
+  },
+  {
+    title: "Data lake medallion layers",
+    year: "2025",
+    summary:
+      "Spark jobs on EMR Serverless that turn raw files into cleaned silver tables and client-ready gold tables, orchestrated by Airflow on MWAA.",
+    tags: ["PySpark", "EMR", "Airflow", "Athena"],
+  },
+  {
+    title: "Measurement validation for platform partners",
+    year: "2026",
+    summary:
+      "Cross-checked brand-level impression and reach figures for partner reporting windows, tracing thousands of cells back to source queries and flagging the few that didn't reconcile.",
+    tags: ["SQL", "Python", "Validation"],
   },
   {
     title: "AI agent toolkit for data operations",
     year: "2026",
     summary:
-      "A library of 70+ agent skills that run pipeline health checks, coverage audits and reprocessing workflows, so investigations that took an afternoon of queries now come back as one report.",
+      "A library of 70+ agent skills for pipeline health checks, coverage audits, warehouse syncs and reprocessing, so investigations that took an afternoon of queries now come back as one report.",
     tags: ["AI agents", "Python", "Automation"],
-  },
-  {
-    title: "ezracarlsen.com",
-    year: "2026",
-    summary: "Moved my brother's photography and writing site off Squarespace to a static build on S3 and CloudFront.",
-    tags: ["TypeScript", "AWS"],
-    url: "https://www.ezracarlsen.com",
   },
 ];
 
